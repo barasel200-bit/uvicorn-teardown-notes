@@ -4,7 +4,26 @@
   "description": "Field notes on tearing down Python ASGI apps: what a quick SIGTERM probe assumes about the upgrade.",
   "license": "MIT",
   "author": "Xinyue Zhan",
-  "repository": {"type": "git", "url": "https://github.com/chesterred/uvicorn-teardown-notes.git"},
-  "keywords": ["uvicorn", "asgi", "sigterm", "deploy", "docker", "python", "shutdown"],
-  "files": ["README.md", "LICENSE", "src"]
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barasel200-bit/uvicorn-teardown-notes.git"
+  },
+  "keywords": [
+    "uvicorn",
+    "asgi",
+    "sigterm",
+    "deploy",
+    "docker",
+    "python",
+    "shutdown"
+  ],
+  "files": [
+    "README.md",
+    "LICENSE",
+    "src"
+  ],
+  "homepage": "https://github.com/barasel200-bit/uvicorn-teardown-notes#readme",
+  "bugs": {
+    "url": "https://github.com/barasel200-bit/uvicorn-teardown-notes/issues"
+  }
 }
