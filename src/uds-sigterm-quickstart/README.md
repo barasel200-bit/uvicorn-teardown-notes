@@ -37,6 +37,20 @@ proc.wait(timeout=30)
 elapsed = time.monotonic() - started
 
 print(f"exit={proc.returncode} teardown={elapsed:.2f}s path_left={is_socket(sock_path)}")
+
+# A release that cannot bind its listening socket exits with STARTUP_FAILURE
+# (3) and logs why; a clean stop exits 0.
+```
+
+`app:app` above is any ASGI app in the same directory. Exit code `3` comes from
+`--uds` and `--fd` only when something else already holds the socket, so the
+probe never waits for the 30 second timeout in that case.
+
+```bash
+$ python probe.py
+exit=0 teardown=1.84s path_left=False
+$ echo $?
+0
 ```
 
 What the output tells you:
