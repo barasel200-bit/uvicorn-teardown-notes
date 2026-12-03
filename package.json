@@ -1,6 +1,6 @@
 {
   "name": "uvicorn-teardown-notes",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Field notes on tearing down Python ASGI apps: what a quick SIGTERM probe assumes about the upgrade.",
   "license": "MIT",
   "author": "Xinyue Zhan",

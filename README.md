@@ -5,7 +5,9 @@ and checklists for Python ASGI services, the kind of thing I reach for before
 an upgrade rather than after an incident.
 
 ```
+```
 npm i uvicorn-teardown-notes
+```
 ```
 
 The package version only moves when a note changes.
