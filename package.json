@@ -1,0 +1,10 @@
+{
+  "name": "uvicorn-teardown-notes",
+  "version": "1.0.0",
+  "description": "Field notes on tearing down Python ASGI apps: what a quick SIGTERM probe assumes about the upgrade.",
+  "license": "MIT",
+  "author": "Xinyue Zhan",
+  "repository": {"type": "git", "url": "https://github.com/chesterred/uvicorn-teardown-notes.git"},
+  "keywords": ["uvicorn", "asgi", "sigterm", "deploy", "docker", "python", "shutdown"],
+  "files": ["README.md", "LICENSE", "src"]
+}
